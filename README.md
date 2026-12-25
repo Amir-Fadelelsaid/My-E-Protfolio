@@ -21,7 +21,8 @@ I investigate security alerts and test cloud permissions. My background in crimi
 
 ## Background
 
-- Master's in cybersecurity and IT management, bachelor's in criminal justice
+Southern New Hampshire University  
+Master’s in Cybersecurity (minor in IT Management) · BS in Criminal Justice
 
 ## Certifications
 
