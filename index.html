@@ -1,144 +1,95 @@
-<!DOCTYPE html> 
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amir Fadelelsaid | Cybersecurity Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <style>
-        body {
-            font-family: 'Poppins', sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #1a1a2e;
-            color: #fff;
-            text-align: center;
-            overflow-x: hidden;
-        }
-        header {
-            background: rgba(15, 52, 96, 0.9);
-            padding: 30px;
-            font-size: 1.5em;
-            position: relative;
-            z-index: 2;
-        }
-        .container {
-            width: 80%;
-            margin: 40px auto;
-            background: rgba(22, 33, 62, 0.9);
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0px 0px 15px rgba(0, 150, 255, 0.3);
-            position: relative;
-            z-index: 2;
-        }
-        h1, h2, h3 {
-            color: #00a8ff;
-        }
-        #particles-js {
-            position: fixed;
-            width: 100%;
-            height: 100%;
-            top: 0;
-            left: 0;
-            z-index: 0;
-            background: url('https://source.unsplash.com/1600x900/?technology,cybersecurity') no-repeat center center/cover;
-        }
-        .interactive-btn {
-            background: #00a8ff;
-            color: #fff;
-            padding: 10px 20px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            margin-top: 15px;
-            transition: transform 0.2s;
-        }
-        .interactive-btn:hover {
-            transform: scale(1.1);
-        }
-        .projects {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-        .project-card {
-            background: #0f3460;
-            padding: 20px;
-            border-radius: 10px;
-            margin: 15px;
-            width: 300px;
-            box-shadow: 0px 5px 15px rgba(0, 150, 255, 0.3);
-            transition: transform 0.3s ease-in-out;
-        }
-        .project-card:hover {
-            transform: scale(1.05);
-        }
-        a {
-            color: #00a8ff;
-            text-decoration: none;
-            font-weight: bold;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .footer {
-            padding: 20px;
-            background: #0f3460;
-            margin-top: 20px;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amir Fadelelsaid | Security operations and cloud security</title>
+<meta name="description" content="Explore Amir Fadelelsaid’s security investigations, cloud identity labs and CloudShieldLab training platform.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#182d38;background:#f5f6f1;font:17px/1.6 system-ui,sans-serif}
+main,nav,footer{width:min(1080px,90%);margin:auto}
+nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem;padding:24px 0}
+nav strong{margin-right:auto}
+nav{border-bottom:1px solid #bfcac8}
+a{color:#03635e;text-underline-offset:4px}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{outline:3px solid #e27b30;outline-offset:4px}
+header{padding:clamp(40px,7vw,90px) 0}
+h1,h2,h3{line-height:1.12;letter-spacing:-.035em;margin:0}
+h1{font-size:clamp(2.5rem,7vw,5.5rem)}
+h2{font-size:2rem;margin-bottom:26px}
+h3{font-size:1.45rem}
+header p{max-width:710px;font-size:1.17rem}
+small{display:block;font:600 .82rem/1.6 ui-monospace,monospace;color:#09645c;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{padding:clamp(22px,3vw,38px);border:1px solid #cbd6d2;border-radius:14px;background:white;display:flex;flex-direction:column}
+article a{margin-top:auto;font-weight:650;align-self:flex-start}
+article:first-child,article:last-child{grid-column:1/-1}
+article:first-child{background:#102f39;color:#fff;border:none}
+article:first-child h3{font-size:2.35rem}
+article:first-child p{max-width:660px}
+article:first-child a,article:first-child small{color:#8ce8cc}
+section{margin-bottom:58px}
+.experience-entry,footer{border-top:1px solid #cbd6d2;padding-top:24px}
+.experience-entry{margin:26px 0}
+@media(max-width:680px){.grid{grid-template-columns:1fr}nav strong{width:100%}body{font-size:16px}}
+</style>
 </head>
 <body>
-    <div id="particles-js"></div>
-    <header>
-        <h1>Amir Fadelelsaid</h1>
-        <h3>Cybersecurity Analyst | SOC Specialist | Cloud Security</h3>
-    </header>
-    
-    <div class="container">
-        <h2>About Me</h2>
-        <p>I'm a Cybersecurity Analyst with expertise in SIEM solutions (Splunk, Microsoft Sentinel), cloud security (AWS, Azure), and incident response. Passionate about proactive threat detection, security automation, and SOC operations, I specialize in log analysis, threat hunting, and vulnerability management to strengthen enterprise security.With hands-on experience in malware analysis, IAM security, and compliance frameworks (NIST CSF, ISO 27001), I excel at detecting, analyzing, and mitigating cyber threats in hybrid cloud environments. My mission is to enhance security operations through efficient detection engineering, security automation, and continuous monitoring.</p>
-    </div>
-
-    <div class="container">
-        <h2>Resume</h2>
-        <p>Download my full resume here:</p>
-        <a href="https://drive.google.com/file/d/1cYzHyzkfGb-1YFnWRdaPCLPaTrmLqgDA/view?usp=sharing">📄 Download Resume</a> 
-    </div>
-
-    <div class="container">
-        <h2>Skills</h2>
-        <p>✅ SIEM (Splunk, Microsoft Sentinel) | ✅ Cloud Security (AWS, Azure) | ✅ Incident Response & Threat Hunting | ✅ Security Operations Center (SOC) Monitoring | ✅ Threat Intelligence & Detection Engineering | ✅ Security Automation & Orchestration (SOAR) | ✅ Log Analysis & Correlation (Splunk, Sentinel) | ✅ Vulnerability Management & Risk Assessment | ✅ Identity & Access Management (IAM) | ✅ Network Security & Firewall Management | ✅ Compliance & Governance (NIST, ISO 27001, CIS) | ✅ Cloud Security Posture Management (CSPM) | ✅ Active Directory Security & Hardening</p>
-    </div>
-
-    <div class="container">
-        <h2>Education</h2>
-        <h3>Master's in Cybersecurity & IT Management</h3>
-        <p><em>Nov 2024 – Nov 2025</em></p>
-        <h3>Bachelor’s in Criminal Justice</h3>
-        <p><em>Dec 2022 – Jun 2023</em></p>
-    </div>
-
-    <div class="container">
-        <h2>Certifications</h2>
-        <p>✅ AZ-500 (Azure Security Engineer Associate) </p>
-        <p>✅ Microsoft SC-200 (Security Operations Analyst) </p>
-        <p>✅ CompTIA CySA+ </p>
-        <p>✅ CompTIA Security+ </p>
-        <p>✅ CompTIA Network+ </p>
-        <p>✅ AWS Cloud Essentials </p>
-        <p>✅ Google Cybersecurity Certificate </p>
-        <p>✅ NIST Cybersecurity Framework (CSF) Certification </p>
-    </div>
-
-    <div class="container">
-  <h2>Experience</h2>
-
-  <div class="experience-entry">
+<nav aria-label="Primary"><strong>Amir Fadelelsaid</strong><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="https://drive.google.com/file/d/1cYzHyzkfGb-1YFnWRdaPCLPaTrmLqgDA/view?usp=sharing">Résumé</a></nav>
+<main>
+<header><small>Security operations / Cloud security</small>
+<h1>Amir Fadelelsaid</h1>
+<p>I investigate security alerts and test cloud permissions. My background in criminal justice shapes how I approach a case. I start with the evidence, check competing explanations and document what would change my decision.</p>
+<a href="https://www.linkedin.com/in/amir-fadelelsaid-477453224">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:Amir.Fadelelsaid@gmail.com">Email me</a></header>
+<section id="projects"><h2>Security projects</h2>
+<div class="grid">
+<article>
+<small>TypeScript · React · PostgreSQL</small><h3>CloudShieldLab</h3>
+<p>Explore 97 interactive labs across seven security categories. Follow a simulated command from the training workspace to the server logic that evaluates it.</p>
+<a href="https://github.com/Amir-Fadelelsaid/CyberCloudSecurityLab" aria-label="View CloudShieldLab on GitHub">View on GitHub ↗</a>
+<a href="https://cloudshieldlab.com/">Open the simulation ↗</a></article>
+<article>
+<small>Splunk · SPL</small><h3>Phishing and firewall triage</h3>
+<p>A blocked request was a true positive. See why I closed the simulated case and what evidence would have changed my decision.</p>
+<a href="https://github.com/Amir-Fadelelsaid/SOC-Phishing-Firewall-Investigation-Splunk" aria-label="View Phishing and firewall triage on GitHub">View on GitHub ↗</a>
+</article>
+<article>
+<small>Entra ID · Azure RBAC</small><h3>Azure access investigation</h3>
+<p>A user passed MFA but could not read logs. Compare the sign-in, role assignments and denied storage request.</p>
+<a href="https://github.com/Amir-Fadelelsaid/Azure-IAM-Security-Lab" aria-label="View Azure access investigation on GitHub">View on GitHub ↗</a>
+</article>
+<article>
+<small>AWS IAM · MFA</small><h3>AWS permission review</h3>
+<p>Trace an IAM policy attachment denial and separate the authorization test from MFA enrollment.</p>
+<a href="https://github.com/Amir-Fadelelsaid/AWS-IAM-least-privilege-mfa-lab" aria-label="View AWS permission review on GitHub">View on GitHub ↗</a>
+</article>
+<article>
+<small>Microsoft Sentinel · KQL</small><h3>Windows sign-in analysis</h3>
+<p>Group failed logons into five-minute windows and compare the results with an IP map.</p>
+<a href="https://github.com/Amir-Fadelelsaid/Microsoft-Azure-Lab" aria-label="View Windows sign-in analysis on GitHub">View on GitHub ↗</a>
+</article>
+<article>
+<small>Terraform · Azure</small><h3>Azure SOC infrastructure</h3>
+<p>Review the Terraform resources for a workspace, Sentinel onboarding and storage alongside the Azure portal captures.</p>
+<a href="https://github.com/Amir-Fadelelsaid/Cloud-Security-Terraform-Lab" aria-label="View Azure SOC infrastructure on GitHub">View on GitHub ↗</a>
+</article>
+<article>
+<small>Elastic Defend · EC2</small><h3>Endpoint alert triage</h3>
+<p>Follow a controlled EICAR exercise from agent coverage to an endpoint decision.</p>
+<a href="https://github.com/Amir-Fadelelsaid/Elastic-Defense-Lab" aria-label="View Endpoint alert triage on GitHub">View on GitHub ↗</a>
+</article>
+<article>
+<small>Wazuh · Shuffle · TheHive</small><h3>SOC automation design</h3>
+<p>Trace a synthetic alert through enrichment, case creation and analyst review. Check how the workflow should handle duplicate alerts.</p>
+<a href="https://github.com/Amir-Fadelelsaid/SOC-Automation-Project-" aria-label="View SOC automation design on GitHub">View on GitHub ↗</a>
+</article>
+</div></section>
+<section id="experience"><h2>Experience</h2>
+<div class="experience-entry">
     <h3>Cyber Security Analyst Intern, LOG(N) Pacific</h3>
-    <p><em>Mar 2025 – Present (Remote)</em></p>
+    <p><em>Started Mar 2025 (Remote)</em></p>
     <ul>
       <li>Conducted threat hunting &amp; incident response using Splunk and Microsoft Sentinel</li>
       <li>Performed vulnerability scans via Tenable Nessus to mitigate risks</li>
@@ -148,11 +99,11 @@
 
   <div class="experience-entry">
     <h3>SOC Analyst, Santander Bank US</h3>
-    <p><em>April 2025 – Present, Quincy, MA</em></p>
+    <p><em>Started April 2025, Quincy, MA</em></p>
     <ul>
-      <li>Monitored SIEM and IDS/IPS for security anomalies, reducing false positives significantly</li>
-      <li>Correlated cyber alerts with physical breaches, enhancing threat response efficiency</li>
-      <li>Documented incidents for compliance and refined detection rules for improved accuracy</li>
+      <li>Monitored SIEM and IDS/IPS for security anomalies</li>
+      <li>Correlated cyber alerts with physical breaches</li>
+      <li>Documented incidents for compliance and refined detection rules</li>
     </ul>
   </div>
 
@@ -165,56 +116,10 @@
       <li>Generated incident reports and optimized SIEM detection rules</li>
     </ul>
   </div>
-
-</div>
-
-   <div class="container">
-        <h2>Projects</h2>
-        <div class="projects">
-            <div class="project-card">
-                <h3>Microsoft Azure Home Lab</h3>
-                <p>A cloud-based cybersecurity lab in Azure using Microsoft Sentinel for real-world attack simulations.</p>
-                <a href="https://github.com/Amir6878/Microsoft-Azure-Home-Lab" target="_blank">View Project</a>
-            </div>
-            <div class="project-card">
-                <h3>SOC Automation Project</h3>
-                <p>Implemented automated threat detection workflows using SIEM tools.</p>
-                <a href="https://github.com/Amir6878/SOC-Automation-Project-" target="_blank">View Project</a>
-            </div>
-            <div class="project-card">
-                <h3>Elastic Defense Lab</h3>
-                <p>Cyber defense simulations and detection engineering with Elastic SIEM.</p>
-                <a href="https://github.com/Amir-Fadelelsaid/Elastic-Defense-Lab" target="_blank">View Project</a>
-            </div>
-            <div class="project-card featured">
-                <h3>CyberLab Security Training Platform</h3>
-                <p>Interactive cloud security training platform with realistic terminal-based simulations for identifying and fixing cloud infrastructure vulnerabilities. Features labs with Beginner, Intermediate, and Advanced difficulty levels as well as step-by-step guidance.</p>
-                <a href="https://github.com/Amir-Fadelelsaid/CyberSecurityLab" target="_blank">View Project</a> /
-                <a href="https://cloudshieldlabbyamirfadel.com/">View website</a>
-        </div>
-        <div class="project-card">
-            <h3>Cloud Security Terraform Lab</h3>
-            <p>Deployed a production-style Azure SOC using Terraform, automating Sentinel, Log Analytics, RBAC, and secure storage with enterprise-grade state management and locking.</p>
-            <a href="https://github.com/Amir-Fadelelsaid/Cloud-Security-Terraform-Lab" target="_blank">View Project</a>
-</div>
-        </div>
-    </div>
-
-    <div class="container">
-        <h2>Contact</h2>
-        <p>📧 Email: <a href="mailto:Amir.Fadelelsaid@gmail.com">Amir.Fadelelsaid@gmail.com</a></p>
-        <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/amir-fadelelsaid-477453224" target="_blank">linkedin.com/in/amir-fadelelsaid-477453224</a></p>
-        <p>📂 GitHub: <a href="https://github.com/Amir-Fadelelsaid" target="_blank">github.com/Amir-Fadelelsaid</a></p>
-    </div>
-
-    <div class="footer">
-        <p>© 2025 Amir Fadelelsaid | Cybersecurity Portfolio</p>
-    </div>
-
-    <script>
-        particlesJS("particles-js", {
-            particles: { number: { value: 80, density: { enable: true, value_area: 800 } }, color: { value: "#00a8ff" } }
-        });
-    </script>
-</body>
-</html>
+</section>
+<section><h2>Education and credentials</h2>
+<p>Master’s in Cybersecurity &amp; IT Management · Bachelor’s in Criminal Justice</p>
+<p>Credentials earned include CompTIA Network+, Security+ and CySA+, Microsoft SC-200 and AZ-500, and AWS Certified Cloud Practitioner.</p>
+</section></main>
+<footer><strong>Amir Fadelelsaid</strong><a href="https://github.com/Amir-Fadelelsaid">GitHub</a><a href="https://www.linkedin.com/in/amir-fadelelsaid-477453224">LinkedIn</a><a href="mailto:Amir.Fadelelsaid@gmail.com">Email</a></footer>
+</body></html>
