@@ -22,4 +22,14 @@ I investigate security alerts and test cloud permissions. My background in crimi
 ## Background
 
 - Master's in cybersecurity and IT management, bachelor's in criminal justice
-- Credentials earned include CompTIA Network+, Security+ and CySA+, Microsoft SC-200 and AZ-500, and AWS Certified Cloud Practitioner
+
+## Certifications
+
+| Certification | Issued | Expires |
+| --- | --- | --- |
+| Microsoft Certified: Security Operations Analyst Associate (SC-200) | Feb 2025 | Feb 2027 |
+| Microsoft Certified: Azure Security Engineer Associate (AZ-500) | Oct 2025 | Oct 2027 |
+| CompTIA CySA+ | Nov 2024 | Nov 2027 |
+| CompTIA Network+ | Jan 2025 | Jan 2028 |
+| CompTIA Security+ | Jan 2025 | Jan 2028 |
+| AWS Certified Cloud Practitioner | Jan 2026 | Jan 2029 |
