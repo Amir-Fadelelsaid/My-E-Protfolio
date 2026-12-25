@@ -17,8 +17,8 @@ Welcome to my **ePortfolio**, where I showcase my expertise, projects, and certi
 - **CompTIA Security+** (Certified January 2025)
 - **CompTIA Network+** (Certified January 2025)
 - **CompTIA CySA+** (Certified November 2024)
-- **Microsoft SC-200: Security Operations Analyst** (Certified February 2025)
-- **AWS Certified Cloud Practitioner** (Certified Feburary 2026)
+- **Microsoft SC-200: Security Operations Analyst** (Certified February 2027)
+- **AWS Certified Cloud Practitioner** (Certified Feburary 2027)
 - **AWS Security Specialty** (In Progress)
 - **Splunk Enterprise Certified Admin** (Upcoming Goal)
 
