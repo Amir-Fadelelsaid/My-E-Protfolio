@@ -19,6 +19,19 @@ I investigate security alerts and test cloud permissions. My background in crimi
 | [Endpoint alert triage](https://github.com/Amir-Fadelelsaid/Elastic-Defense-Lab) | Follow a controlled EICAR exercise from agent coverage to an endpoint decision. |
 | [SOC automation design](https://github.com/Amir-Fadelelsaid/SOC-Automation-Project-) | Trace a synthetic alert through enrichment, case creation and analyst review. Check how the workflow should handle duplicate alerts. |
 
+## Reproducible engineering evidence
+
+- [SOC alert triage](https://github.com/Amir-Fadelelsaid/SOC-Automation-Project-/actions)
+- [Terraform mock validation](https://github.com/Amir-Fadelelsaid/Cloud-Security-Terraform-Lab/actions)
+- [Sentinel synthetic detection cases](https://github.com/Amir-Fadelelsaid/Microsoft-Azure-Lab/actions)
+- [Splunk synthetic firewall cases](https://github.com/Amir-Fadelelsaid/SOC-Phishing-Firewall-Investigation-Splunk/actions)
+- [Elastic detection reference tests](https://github.com/Amir-Fadelelsaid/Elastic-Defense-Lab/actions)
+- [AWS policy audit](https://github.com/Amir-Fadelelsaid/AWS-IAM-least-privilege-mfa-lab/actions)
+- [Azure RBAC audit](https://github.com/Amir-Fadelelsaid/Azure-IAM-Security-Lab/actions)
+- [CloudShieldLab build and catalog checks](https://github.com/Amir-Fadelelsaid/CyberCloudSecurityLab/actions)
+
+These workflows cover offline reference tests, synthetic events, mocked infrastructure checks and application build validation. They do not establish live SIEM query execution, cloud deployment or production security. Review each run and repository for its scope and current status.
+
 ## Background
 
 Southern New Hampshire University  
